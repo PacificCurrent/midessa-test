@@ -1,0 +1,89 @@
+/* Custom Design Tokens & Effects Based on UI UX Pro Max */
+
+:root {
+    --primary: #A0A4B0;
+    --secondary: #262016;
+    --accent: #D4AF37; /* Gold for premium feel */
+    --bg-soft: #FFF5F5;
+    --text-main: #2D3436;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* Glassmorphism Classes */
+.glass {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+.glass-dark {
+    background: rgba(38, 32, 22, 0.6);
+    backdrop-filter: blur(12px) saturate(150%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-hover {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.glass-hover:hover {
+    background: rgba(255, 255, 255, 0.6);
+    transform: scale(1.02) translateY(-5px);
+    box-shadow: 0 15px 45px 0 rgba(31, 38, 135, 0.1);
+}
+
+
+/* Transitions */
+.transition-standard {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-soft);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--secondary);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Micro-animations */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.animate-float {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4 {
+    letter-spacing: -0.02em;
+}
+
+/* CTA Glow */
+.cta-glow:hover {
+    box-shadow: 0 0 20px rgba(160, 164, 176, 0.3);
+}
